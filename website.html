@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ruanguang - Pengelolaan Uang</title>
+
+    <!-- Menghubungkan HTML dengan CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ContentMain.css">
+    
+    <!-- Menghubungkan HTML dengan JavaScript -->
+    <script src="main.js" defer></script>
+    <script src="ContentMain.js" defer></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>Ruanguang</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#profil">About / Profil</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <section id="home">
+        <h1>Kelola Uangmu dengan Ruanguang</h1>
+
+        <p>
+            Catat pemasukan dan pengeluaranmu
+            untuk mengetahui sisa saldo.
+        </p>
+    </section>
+  
+  <!-- about -->
+  
+<section id="profil">
+        <div class="profil-header">
+            <p class="label-section">TENTANG KAMI</p>
+            <h2>Kenalan dengan Ruanguang</h2>
+            <p class="profil-deskripsi">
+                Mengelola uang jadi lebih mudah, dimulai dari
+                memahami ke mana uangmu pergi.
+            </p>
+        </div>
+
+        <div class="profil-content">
+            <div class="profil-card">
+                <div class="profil-icon">💡</div>
+                <h3>Latar Belakang</h3>
+                <p>
+                    Ruanguang hadir untuk membantu pengguna
+                    memahami kondisi keuangan pribadi melalui
+                    pencatatan pemasukan dan pengeluaran yang sederhana.
+                </p>
+            </div>
+
+            <div class="profil-card">
+                <div class="profil-icon">🎯</div>
+                <h3>Tujuan Kami</h3>
+                <p>
+                    Membantu pengguna menghitung sisa saldo,
+                    mengenali pola pengeluaran, dan membangun
+                    kebiasaan mengelola uang dengan lebih teratur.
+                </p>
+            </div>
+
+            <div class="profil-card">
+                <div class="profil-icon">📊</div>
+                <h3>Fitur Utama</h3>
+                <p>
+                    Masukkan jumlah pemasukan dan pengeluaran,
+                    lalu Ruanguang akan menghitung selisihnya
+                    agar kondisi keuangan lebih mudah dipahami.
+                </p>
+            </div>
+        </div>
+
+        <div class="profil-penutup">
+            <h3>Mulai Kelola Uangmu dengan Lebih Baik</h3>
+            <p>
+                Langkah kecil dalam mencatat keuangan bisa
+                membantu membangun kebiasaan finansial yang lebih baik.
+            </p>
+            <a href="#keuangan" class="profil-button">
+                Coba Sekarang →
+            </a>
+        </div>
+    </section>
+  
+    <!-- Fitur Pengelolaan Uang -->
+    <section id="keuangan">
+        <h2>Pengelolaan Uang</h2>
+
+        <label for="pemasukan">Pemasukan (Rp)</label>
+        <input
+            type="number"
+            id="pemasukan"
+            placeholder="Masukkan pemasukan"
+            min="0"
+        >
+
+        <label for="pengeluaran">Pengeluaran (Rp)</label>
+        <input
+            type="number"
+            id="pengeluaran"
+            placeholder="Masukkan pengeluaran"
+            min="0"
+        >
+
+        <button type="button" id="hitung">
+            Hitung Saldo
+        </button>
+
+        <h3>Sisa Saldo:</h3>
+        <p id="saldo">Rp0</p>
+
+        <p id="pesan" role="status"></p>
+    </section>
+
+    
+    <!-- MAIN CONTENT - ANGGOTA 3 -->
+    <main id="main-content">
+
+        <!-- Ringkasan Keuangan -->
+        <section id="dashboard">
+            <h2>Ringkasan Keuangan</h2>
+
+            <p class="content-description">
+                Pantau kondisi keuanganmu melalui
+                ringkasan berikut.
+            </p>
+
+            <div class="content-cards">
+
+                <article class="content-card">
+                    <h3>Total Saldo</h3>
+                    <p id="total-saldo">Rp0</p>
+                    <span>Sisa uang yang kamu miliki</span>
+                </article>
+
+                <article class="content-card">
+                    <h3>Total Pemasukan</h3>
+                    <p id="total-pemasukan">Rp0</p>
+                    <span>Total uang yang diterima</span>
+                </article>
+
+                <article class="content-card">
+                    <h3>Total Pengeluaran</h3>
+                    <p id="total-pengeluaran">Rp0</p>
+                    <span>Total uang yang digunakan</span>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Informasi dan Tips Keuangan -->
+        <section id="informasi">
+            <h2>Tips Mengelola Uang</h2>
+
+            <div class="content-cards">
+
+                <article class="content-card">
+                    <h3>Catat Keuangan</h3>
+                    <p>
+                        Catat setiap pemasukan dan
+                        pengeluaran agar keuangan
+                        lebih mudah dipantau.
+                    </p>
+                </article>
+
+                <article class="content-card">
+                    <h3>Buat Anggaran</h3>
+                    <p>
+                        Atur batas pengeluaran
+                        sesuai kebutuhanmu.
+                    </p>
+                </article>
+
+                <article class="content-card">
+                    <h3>Biasakan Menabung</h3>
+                    <p>
+                        Sisihkan sebagian uang untuk
+                        mencapai tujuan keuanganmu.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+    <!-- AKHIR MAIN CONTENT - ANGGOTA 3 -->
+    
+  </body>
+</html>
